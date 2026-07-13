@@ -1,0 +1,42 @@
+# --- Virtual environment ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Python cache / build artifacts ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# --- Secrets ---
+.env
+*.env
+!.env.example
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- VS Code (keep shared settings, ignore personal ones) ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+
+# --- Local test images ---
+# Uncomment the next line if you don't want to commit the sample/master
+# images you drop into data/ (recommended if they contain confidential
+# unreleased artwork):
+# data/master/*
+# data/samples/*
+# !data/master/.gitkeep
+# !data/samples/.gitkeep
